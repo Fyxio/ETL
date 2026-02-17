@@ -1,0 +1,11 @@
+driver_name,trip_id,pickup_zone,amount
+Alice Dupont,TRIP001,Paris Centre,18.5
+Bob Martin,TRIP002,La Défense,22.0
+Alice Dupont,TRIP003,Gare du Nord,12.75
+Claire Bernard,TRIP004,Montparnasse,16.2
+David Leroy,TRIP005,Bastille,9.8
+Bob Martin,TRIP006,Châtelet,14.6
+Emma Petit,TRIP007,Opéra,19.3
+Claire Bernard,TRIP008,La Défense,25.0
+David Leroy,TRIP009,Gare de Lyon,11.4
+Emma Petit,TRIP010,Paris Centre,20.9
